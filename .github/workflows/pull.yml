@@ -1,0 +1,10 @@
+name: Pull Request
+run-name: PR
+on: [pull_request]
+
+jobs:
+  pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show Pull Request message
+        run: echo "PR Recieved!"
